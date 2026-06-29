@@ -110,7 +110,7 @@ The dataset was cleaned and transformed using Power Query by performing the foll
 
 
 ```markdown
-![Uber Dashboard](Images/dashboard.png)
+![Uber Dashboard](Image/dashboard.png)
 ```
 
 ---
