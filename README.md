@@ -109,9 +109,8 @@ The dataset was cleaned and transformed using Power Query by performing the foll
 ## 📸 Dashboard Preview
 
 
-```markdown
 ![Uber Dashboard](Image/dashboard.png)
-```
+
 
 ---
 
