@@ -91,7 +91,7 @@ The dataset was cleaned and transformed using Power Query by performing the foll
 * **Auto** was the most frequently booked and highest revenue-generating vehicle category.
 * The average ride distance was **24.64 km**.
 * The average driver rating was **4.23 / 5**, reflecting positive customer satisfaction.
-* Booking demand varied throughout the year with noticeable monthly fluctuations.
+* Monthly booking demand showed minimal fluctuations, maintaining a steady trend throughout the year.
 * Digital payment methods accounted for a significant portion of completed bookings.
 
 ---
